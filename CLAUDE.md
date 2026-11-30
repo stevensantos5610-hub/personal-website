@@ -39,6 +39,7 @@ Then preview at `http://localhost:8420`. **Known gotcha:** this server sends no 
 - Contact: Steven.Santos5610@gmail.com · Boston, MA. The phone number and the expected graduation date were both removed from the site at the user's request on 2026-11-17; don't add either back.
 - LinkedIn: linkedin.com/in/steven-santos-8b6182276
 - Handshake: app.joinhandshake.com/profiles/558u2bbw
+- SOP count at ABCD is **30+** everywhere on the site (user changed it 75+ → 50+ → 30+, latest on 2026-11-30). Keep every mention in sync.
 - Newest role (top of Experience): Incoming IT Intern, WinnCompanies, Boston MA — Nov 2026–Present; supports technology implementations, system integrations, and IT asset tracking during property onboarding/offboarding. Intro cites the 2026 NMHC Top 50 Managers (#9, 122,183 units) and the 2026 NAHMA Affordable 100 (#2, 96,833 subsidized units), so recheck both yearly, plus the 30 states + D.C. + Puerto Rico footprint from winncompanies.com/about. One bullet on the role. Don't use "5th largest multi-family manager" from Winn's About page: it's undated and NMHC now has them at #9.
 - Past role: Administrative Operations Intern, ABCD (Action for Boston Community Development), IT Services — Jun 2026–Nov 2026, end date given by the user on 2026-11-06. About section copy is in past tense.
 - Other experience: Santos Hardwood Floors and Construction (family business, 20+ years, Everett MA) · Digital Ready tech apprenticeship (Roxbury, MA, Jun–Aug 2023)
